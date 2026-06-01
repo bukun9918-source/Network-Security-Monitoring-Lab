@@ -25,3 +25,20 @@ The project focuses on capturing and analyzing network traffic, understanding co
 
 ## Lab Architecture
 
+```text
++--------------------+
+|   kAli Linux VM    |
+|  (Attacker/Test)   |
+|  192.168.50.20     |
++---------+----------+
+          |
+          |
+   Internal Network
+       (cyberLab)
+          |
+          |
++---------+----------+
+|     Ubuntu VM      |
+|    (Victim Host)   |
+|    192.168.50.10   |
++--------------------+
